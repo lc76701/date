@@ -1,0 +1,46 @@
+# Local environment files. Use placeholders only in .env.example.
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+.envrc.*
+
+# Local configuration and credentials
+config.json
+config.local.json
+config.*.local.json
+secret/
+secrets/
+.secret
+.secrets
+secret.json
+secrets.json
+credentials.json
+credentials.*.json
+service-account*.json
+serviceAccount*.json
+*-firebase-adminsdk-*.json
+.netrc
+
+# Private keys and key stores
+.ssh/
+id_rsa
+id_ed25519
+id_ecdsa
+*.key
+*.pem
+*.p8
+*.p12
+*.pfx
+
+# Local databases and SQLite journals, WAL and shared memory files
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Local Vercel data
+.vercel/
